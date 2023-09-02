@@ -1,0 +1,1 @@
+&copy; 2023 Francisco Coya. Todos los Derechos Reservados.
